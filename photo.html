@@ -35,9 +35,16 @@
               images
             </h1>
             <h2><span class="green">Find an image that works for you</span></h2>
-            <form action="https://pexafy.com/?q= " method="get">
-                <input type="text" name="q" placeholder="Search Pexafy...">
-                <button type="submit"><span class="green2">Search</span></button>
+            <form class="form-search" id="formSearch">
+              <div class="form-search__group">
+                <input
+                  class="form-search__input"
+                  type="text"
+                  id="inputSearch"
+                  placeholder="Search in Pexafy" required>
+      
+              </div>
+                <button class="form-search__button"  type="submit"><span class="green2">Search</span></button>
             </form>
           </div>
         </div>
